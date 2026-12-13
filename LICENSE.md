@@ -4,7 +4,7 @@ Version 1.0 — 2026-12-13. Copyright © 2026 galaiworks. All rights reserved ex
 
 Publisher: [galaiworks](https://github.com/galaiworks). Support and permission requests: [MouseBridge Issues](https://github.com/galaiworks/mousebridge-beta/issues).
 
-These terms apply to the MouseBridge application binary distributed with `v0.3.3-beta.1`. This repository contains distribution information; the product source code remains private.
+These terms apply to the MouseBridge application binary distributed with `v0.3.4-beta.1`. This repository contains distribution information; the product source code remains private.
 
 1. **Free use.** You may download, install and use this beta binary for personal or business purposes without a fee. You may make backup copies for your own use. No subscription, account or payment is required by the app. This permission for this released version has no time limit.
 2. **Retained rights.** This is a binary-use license, not an open-source license. No product source code, ownership or sublicense rights are granted. Redistribution, resale or distribution of modified copies requires the publisher's permission, except where applicable law permits otherwise. You may share the official Releases link freely.
@@ -19,7 +19,7 @@ MouseBridge is independent of Buffalo and Logitech. Their names and trademarks r
 
 第1版・2026-12-13。著作権者・公開者表示：galaiworks。以下で許諾する権利を除き、権利を留保します。問い合わせ・追加の許可申請は[GitHub Issues](https://github.com/galaiworks/mousebridge-beta/issues)で受け付けます。
 
-この条件は、`v0.3.3-beta.1`で配布するMouseBridgeアプリのバイナリに適用します。このリポジトリは配布情報用であり、製品ソースコードは非公開です。
+この条件は、`v0.3.4-beta.1`で配布するMouseBridgeアプリのバイナリに適用します。このリポジトリは配布情報用であり、製品ソースコードは非公開です。
 
 1. **無料利用**：個人・業務のいずれでも、料金なしでダウンロード・インストール・利用できます。自分で利用するためのバックアップコピーを作成できます。アプリの利用にサブスクリプション、アカウント登録、支払は不要です。この公開バージョンの利用許諾に期限は設けません。
 2. **留保する権利**：バイナリの利用許諾であり、オープンソースライセンスではありません。製品ソースコード、所有権、再許諾権を提供するものではありません。法令で認められる場合を除き、再配布、再販売、改変版の配布には公開者の許可が必要です。公式Releasesページへのリンクは自由に共有できます。

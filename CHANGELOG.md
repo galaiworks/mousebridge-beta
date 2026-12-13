@@ -1,5 +1,15 @@
 # Release notes
 
+## 0.3.4-beta.1 — 2026-12-14
+
+- Fixes the vertical scroll reversal switch changing only the edited settings while active capture kept the old direction. Changes now reach active and waiting capture sessions immediately, without reopening capture or applying unrelated unsaved settings.
+- Clears old vertical smoothing momentum when the direction changes, while preserving horizontal momentum and held buttons. Reapplying the same value preserves pending scrolling.
+- Adds immediate-versus-saved guidance in all eight interface languages. Save settings to keep the selected direction after quitting.
+- The reviewed source passed 128 Core, 123 capture/residency and 1,639 localization checks, plus 10 independent boundary checks. A local GUI on/off/on check confirmed the active setting; physical wheel direction/feel was not tested.
+- The free Universal distribution is Developer ID-signed and Apple-notarized. Final signed-package installation/permission/input, whole-Mac reboot/login, Intel and macOS 14 hardware acceptance remain deferred and unpassed. Product source stays private.
+
+日本語：縦反転のスイッチ変更を実行中と待機中の入力処理へすぐ反映するよう修正しました。旧い縦慣性だけを破棄し、他の未保存設定は取り込みません。次回起動にも保持するには設定を保存してください。機械試験と独立レビューは合格、物理ホイールの向き・体感と最終署名版実機、Mac本体再起動は後日に保留しています。
+
 ## 0.3.3-beta.1 — 2026-12-13
 
 - Pointer speed changes apply immediately to active and waiting input sessions without reopening capture or applying other unsaved settings.

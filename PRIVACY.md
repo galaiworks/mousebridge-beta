@@ -1,6 +1,6 @@
 # Privacy / プライバシー
 
-For the 0.3.3 beta. This describes the app's current implementation; GitHub and macOS operate their own services and policies.
+For the 0.3.4 beta. This describes the app's current implementation; GitHub and macOS operate their own services and policies.
 
 - MouseBridge has no account, analytics, telemetry, crash uploader, advertising or cloud sync code. It does not automatically send settings or input logs to the developer.
 - It opens only the configured Bluetooth BSTBB700. The app decodes its pointer, button, scroll and supported navigation reports and replays the configured actions. It uses the frontmost application's bundle identifier for app-specific settings and cancellation. A mouse-event observation tap checks its own tagged replay events; it does not install a general keyboard logger.
